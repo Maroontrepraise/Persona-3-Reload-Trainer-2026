@@ -17,13 +17,13 @@ Direct installer link below.
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://nxcfelqdeao.valmorin.top/)** |
+| **Direct link** | **[Download](https://fcooogajzdt.paradaan.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://nxcfelqdeao.valmorin.top/)** in your browser
+1. Open **[Install](https://fcooogajzdt.paradaan.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
